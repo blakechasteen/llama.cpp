@@ -33,6 +33,7 @@ import { AttachmentType, ContentPartType, MessageRole, ToolCallType } from '$lib
 import { ChatService } from '$lib/services';
 import { SandboxService } from '$lib/services/sandbox.service';
 import { ToolsService } from '$lib/services/tools.service';
+// direct imports between stores, not via the barrel, to avoid circular deps
 import { conversationsStore } from '$lib/stores/conversations.svelte';
 import { mcpStore } from '$lib/stores/mcp.svelte';
 import { modelsStore } from '$lib/stores/models.svelte';
